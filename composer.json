@@ -1,0 +1,13 @@
+{
+  "name": "student/php-mini-event-booking-app",
+  "description": "Week 2 lab - PHP Mini Event Booking App",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {
+    "vlucas/phpdotenv": "^5.6"
+  }
+}
